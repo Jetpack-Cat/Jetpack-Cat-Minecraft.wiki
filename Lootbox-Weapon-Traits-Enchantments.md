@@ -3,7 +3,7 @@ Lootbox tools and weapons come with pre-applied traits/enchantments.
 A = Armor, W = Weapon, T = Tool
 
 <ul>
-<li>**Speedy &amp; Speedier** - gives player speed on use. (A)</li>
+<li><b>Speedy &amp; Speedier</b> - gives player speed on use. (A)</li>
 <li>Bouncy &amp; Bouncier - gives player jump boost on use. (A)</li>
 <li>Resistant &amp; More Resistant - gives player resistance on use. (A)</li>
 <li>Fire Resistant &amp; More Fire Resistant - gives player fire resistance on use. (A)</li>
