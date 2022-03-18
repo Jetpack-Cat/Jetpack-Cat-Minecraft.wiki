@@ -1,6 +1,7 @@
-Welcome to the Jetpack-Cat-Minecraft wiki!
+Jetpack Cat Minecraft was created by and for the YouTube channel **[Jetpack Cat](https://youtube.com/c/jetpackcat)**.
 
-See the page links at the right to get started.
+You can also join the **[Discord](https://discord.gg/whatever)** to ask any questions you may have, or just hang out. 
 
-Youtube Link:
-Discord Link:
+If you would like to donate to us, we have a **[Patreon](https://www.patreon.com/jetpackcat?fan_landing=true)**.
+
+This wiki will take you through some of the major features, and link you to videos for more in depth details and how-to.
