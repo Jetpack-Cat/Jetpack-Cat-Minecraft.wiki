@@ -1,4 +1,4 @@
-### **Fishing**
+### **Fishing Loot**
 A lot of loot can be obtained by fishing, including some overpowered stuff, like a creative generator from Create mod. Some things are incredibly rare, while others like bullets and gun attachments are more common.
 
 ### **Gun Attachments**
