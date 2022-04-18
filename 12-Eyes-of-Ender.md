@@ -10,14 +10,25 @@ If you want to know what an effects does, press e to access your inventory and h
 ### **Locations to find Ender Eyes**
 
 **Magical Eye** - Dropped by Evokers
+
 **Rogue Eye** - Found in Jungle Pyramids
+
 **Old Eye** - Found in Desert Pyramids
+
 **Nether Eye** - Found in Nether Fortresses
+
 **Cold Eye** - Found in Igloos
+
 **End Crystal Eye** - Craftable using End Crystal Fragments, a new ore
+
 **Lost Eye** - Found in Mineshafts
+
 **Black Eye** - Found in buried chests
+
 **Corrupted Eye** - Found in Pillager Outposts
+
 **Guardian Eye** - Found by killing an Elder Guardian
+
 **Wither Eye** - Dropped by the Wither
+
 **Witch Eye** - Found in Witch Huts, also craftable by combining a normal Ender Eye with a witch pupil
