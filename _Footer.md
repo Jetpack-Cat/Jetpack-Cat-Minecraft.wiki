@@ -1,1 +1,1 @@
-Footer
+We'll be playing Jetpack Cat Minecraft on the [Jetpack Cat YouTube Channel](https://www.youtube.com/c/jetpackcat), come watch if you want to learn the secrets the wiki doesn't tell you.
