@@ -1,7 +1,7 @@
 ### **About**
 There are a total of 12 Eyes of Ender you will need to collect to get to the End dimension. Once you have all 12 eyes, find a stronghold by throwing one of the eyes into the air and following the direction it moves. Careful, each eye has effects it applies to the player when held in your hand. 
 
-### **Effects**
+### **Eye Effects**
 Each eye has good and bad effects it applies to you. These effects may be beneficial in some situations, and detrimental in others. Some effects change based on which hand you hold the eye in, and which dimension you're in. 
 
 ### **Effect Descriptions**
