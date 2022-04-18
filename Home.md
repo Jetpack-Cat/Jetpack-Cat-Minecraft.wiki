@@ -1,4 +1,4 @@
-Use the links on the right to learn.
+Use the links on the right.
 
 **Jetpack Cat Minecraft** was created by and for the YouTube channel **[Jetpack Cat](https://youtube.com/c/jetpackcat)**.
 
