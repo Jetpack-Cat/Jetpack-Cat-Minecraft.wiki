@@ -1,4 +1,4 @@
-![](https://github.com/Jetpack-Cat/files/blob/main/images/skullbanner.png?raw=true)
+![](https://github.com/Jetpack-Cat/files/blob/main/images/wiki_skullbanner.png?raw=true)
 
 Use the links on the right.
 
