@@ -10,7 +10,7 @@ If you would like to donate to us, we have a **[Patreon](https://www.patreon.com
 
 This wiki will take you through some of the major features, and link you to videos for more in depth details and how-to.
 
-The Jetpack Cat Minecraft modpack may be downloaded from **[Curseforge.com](https://curseforge.com)**
+The Jetpack Cat Minecraft modpack may be downloaded from the **[Curseforge launcher](https://download.curseforge.com/)**.
 
 ### **Tips and Tricks**
 Play in fullscreen mode, press F11 to toggle fullscreen on and off. You get better FPS in fullscreen mode.
