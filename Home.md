@@ -12,9 +12,16 @@ This wiki will take you through some of the major features, and link you to vide
 
 The Jetpack Cat Minecraft modpack may be downloaded from the **[Curseforge launcher](https://download.curseforge.com/)**.
 
-### **Tips and Tricks**
-Play in fullscreen mode, press F11 to toggle fullscreen on and off. You get better FPS in fullscreen mode.
+### **Performance Tips**
+* Play in fullscreen mode -  You get better FPS in fullscreen mode, press F11 to toggle fullscreen on and off.
+* FPS - Set your Minecraft FPS slider to be the same as your monitor, any higher and it's just wasting your PC's performance. If you have a 60 hz screen, set your FPS to 65.
+* Optifine - Make sure you have Optifine installed, it gives massive performance improvements.
 
+
+
+
+
+### **Tips and Tricks**
 You can shoot through tree leaves, if there's a horde of zombies below you under a tree, shoot through the leaves.
 
 You start out with an enchanted backpack, equip it and press B to view its contents. The enchantment is called Marksman and will pull ammo from your backpack to your gun when you reload, so always try to keep your ammo in your backpack to keep your inventory clear for items you'll pick up when killing hordes of mobs. You won't want to stop to sort your inventory, so making sure your inventory is as clear as possible before surviving the night is highly suggested.
