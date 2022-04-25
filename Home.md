@@ -16,6 +16,7 @@ The Jetpack Cat Minecraft modpack may be downloaded from the **[Curseforge launc
 * Play in fullscreen mode -  You get better FPS in fullscreen mode, press F11 to toggle fullscreen on and off.
 * FPS - Set your Minecraft FPS slider to be the same as your monitor, any higher and it's just wasting your PC's performance. If you have a 60 hz screen, set your FPS to 65.
 * Optifine - Make sure you have Optifine installed, it gives massive performance improvements.
+* Jetpack Cat uses "minecraft comes alive" mod for villages, which adds the interactive villagers. These villages are much more laggy than vanilla villages. If you're playing on a really low-end computer and villages are killing your performance, you could try removing this mod to bring vanilla villages back.
 
 
 
