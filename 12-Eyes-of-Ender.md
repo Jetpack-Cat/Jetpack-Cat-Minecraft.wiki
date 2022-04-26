@@ -24,7 +24,8 @@ If you want to know what an effects does, press e to access your inventory and h
 
 ### **Locations to find Ender Eyes**
 
-**Magical Eye** - Dropped by Evokers
+<img src="https://github.com/Jetpack-Cat/files/blob/main/wiki/eyes/magical_eye.png" alt="Magical Eye" width="48" height="48" /> 
+ **Magical Eye** - Dropped by Evokers
 
 **Rogue Eye** - Found in Jungle Pyramids
 
