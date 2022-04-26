@@ -1,3 +1,5 @@
+![](https://github.com/Jetpack-Cat/files/blob/main/wiki/eyes/black_eye.png)
+
 ### **About**
 There are a total of 12 Eyes of Ender you will need to collect to get to the End dimension. Once you have all 12 eyes, find a stronghold by throwing one of the eyes into the air and following the direction it moves. Careful, each eye has effects it applies to the player when held in your hand. 
 
