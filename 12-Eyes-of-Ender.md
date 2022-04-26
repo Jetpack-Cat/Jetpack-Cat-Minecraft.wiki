@@ -1,4 +1,5 @@
-<img src="https://github.com/Jetpack-Cat/files/blob/main/wiki/eyes/black_eye.png" alt="Black Eye" width="32" height="32" /> <img src="https://github.com/Jetpack-Cat/files/blob/main/wiki/eyes/black_eye.png" alt="Black Eye" width="32" height="32" /> <img src="https://github.com/Jetpack-Cat/files/blob/main/wiki/eyes/black_eye.png" alt="Black Eye" width="32" height="32" />
+<img src="https://github.com/Jetpack-Cat/files/blob/main/wiki/eyes/black_eye.png" alt="Black Eye" width="32" height="32" /> 
+<img src="https://github.com/Jetpack-Cat/files/blob/main/wiki/eyes/black_eye.png" alt="Black Eye" width="32" height="32" /> <img src="https://github.com/Jetpack-Cat/files/blob/main/wiki/eyes/black_eye.png" alt="Black Eye" width="32" height="32" />
 
 
 
