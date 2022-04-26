@@ -23,10 +23,10 @@ Each eye has good and bad effects it applies to you. These effects may be benefi
 If you want to know what an effects does, press e to access your inventory and hover your mouse over the effect to see a description. This works with any effect you have applied to you.
 
 ### **Locations to find Ender Eyes**
-
+<div>
 <img src="https://github.com/Jetpack-Cat/files/blob/main/wiki/eyes/magical_eye.png" alt="Magical Eye" width="48" height="48" style="vertical-align:middle" />  
  <b>Magical Eye</b> - Dropped by Evokers
-
+</div>
 **Rogue Eye** - Found in Jungle Pyramids
 
 **Old Eye** - Found in Desert Pyramids
