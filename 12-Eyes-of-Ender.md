@@ -27,24 +27,35 @@ If you want to know what an effects does, press e to access your inventory and h
 <img src="https://github.com/Jetpack-Cat/files/blob/main/wiki/eyes/magical_eye.png" alt="Magical Eye" width="48" height="48" valign="middle" />  
  <b>Magical Eye</b> - Dropped by Evokers
 
-**Rogue Eye** - Found in Jungle Pyramids
+<img src="https://github.com/Jetpack-Cat/files/blob/main/wiki/eyes/rogue_eye.png" alt="Magical Eye" width="48" height="48" valign="middle" />  
+ <b>Magical Eye</b> - Found in Jungle Pyramids
 
-**Old Eye** - Found in Desert Pyramids
+<img src="https://github.com/Jetpack-Cat/files/blob/main/wiki/eyes/old_eye.png" alt="Magical Eye" width="48" height="48" valign="middle" />  
+ <b>old Eye</b> - Found in Desert Pyramids
 
-**Nether Eye** - Found in Nether Fortresses
+<img src="https://github.com/Jetpack-Cat/files/blob/main/wiki/eyes/magical_eye.png" alt="Nether Eye" width="48" height="48" valign="middle" />  
+ <b>Nether Eye</b> - Found in Nether Fortresses
 
-**Cold Eye** - Found in Igloos
+<img src="https://github.com/Jetpack-Cat/files/blob/main/wiki/eyes/magical_eye.png" alt="Cold Eye" width="48" height="48" valign="middle" />  
+ <b>Cold Eye</b> - Found in Igloos
 
-**End Crystal Eye** - Craftable using End Crystal Fragments, a new ore
+<img src="https://github.com/Jetpack-Cat/files/blob/main/wiki/eyes/magical_eye.png" alt="End Crystal Eye" width="48" height="48" valign="middle" />  
+ <b>End Crystal Eye</b> - Craftable using End Crystal Fragments, a new ore
 
-**Lost Eye** - Found in Mineshafts
+<img src="https://github.com/Jetpack-Cat/files/blob/main/wiki/eyes/magical_eye.png" alt="Lost Eye" width="48" height="48" valign="middle" />  
+ <b>Lost Eye</b> - Found in Mineshafts
 
-**Black Eye** - Found in buried chests
+<img src="https://github.com/Jetpack-Cat/files/blob/main/wiki/eyes/magical_eye.png" alt="Black Eye" width="48" height="48" valign="middle" />  
+ <b>Black Eye</b> - Found in buried chests
 
-**Corrupted Eye** - Found in Pillager Outposts
+<img src="https://github.com/Jetpack-Cat/files/blob/main/wiki/eyes/magical_eye.png" alt="Corrupted Eye" width="48" height="48" valign="middle" />  
+ <b>Corrupted Eye</b> - Found in Pillager Outposts
 
-**Guardian Eye** - Found by killing an Elder Guardian
+<img src="https://github.com/Jetpack-Cat/files/blob/main/wiki/eyes/magical_eye.png" alt="Guardian Eye" width="48" height="48" valign="middle" />  
+ <b>Guardian Eye</b> - Found by killing an Elder Guardian
 
-**Wither Eye** - Dropped by the Wither
+<img src="https://github.com/Jetpack-Cat/files/blob/main/wiki/eyes/magical_eye.png" alt="Wither Eye" width="48" height="48" valign="middle" />  
+ <b>Wither Eye</b> - Dropped by the Wither
 
-**Witch Eye** - Found in Witch Huts, also craftable by combining a normal Ender Eye with a witch pupil
+<img src="https://github.com/Jetpack-Cat/files/blob/main/wiki/eyes/magical_eye.png" alt="Witch Eye" width="48" height="48" valign="middle" />  
+ <b>Witch Eye</b> - Found in Witch Huts, also craftable by combining a normal Ender Eye with a witch pupil
