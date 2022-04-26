@@ -1,17 +1,15 @@
-<img src="https://github.com/Jetpack-Cat/files/blob/main/wiki/eyes/black_eye.png" alt="Black Eye" width="32" height="32" /> 
-<img src="https://github.com/Jetpack-Cat/files/blob/main/wiki/eyes/cold_eye.png" alt="Black Eye" width="32" height="32" /> 
-<img src="https://github.com/Jetpack-Cat/files/blob/main/wiki/eyes/cold_eye1.png" alt="Black Eye" width="32" height="32" /> 
-
-<img src="https://github.com/Jetpack-Cat/files/blob/main/wiki/eyes/corrupted_eye.png" alt="Black Eye" width="32" height="32" />
-<img src="https://github.com/Jetpack-Cat/files/blob/main/wiki/eyes/end_crystal_eye.png" alt="Black Eye" width="32" height="32" /> 
-<img src="https://github.com/Jetpack-Cat/files/blob/main/wiki/eyes/guardian_eye.png" alt="Black Eye" width="32" height="32" /> 
-<img src="https://github.com/Jetpack-Cat/files/blob/main/wiki/eyes/lost_eye.png" alt="Black Eye" width="32" height="32" />
-<img src="https://github.com/Jetpack-Cat/files/blob/main/wiki/eyes/magical_eye.png" alt="Black Eye" width="32" height="32" /> 
-<img src="https://github.com/Jetpack-Cat/files/blob/main/wiki/eyes/nether_eye.png" alt="Black Eye" width="32" height="32" /> 
-<img src="https://github.com/Jetpack-Cat/files/blob/main/wiki/eyes/old_eye.png" alt="Black Eye" width="32" height="32" />
-<img src="https://github.com/Jetpack-Cat/files/blob/main/wiki/eyes/rogue_eye.png" alt="Black Eye" width="32" height="32" /> 
-<img src="https://github.com/Jetpack-Cat/files/blob/main/wiki/eyes/witch_eye.png" alt="Black Eye" width="32" height="32" /> 
-<img src="https://github.com/Jetpack-Cat/files/blob/main/wiki/eyes/wither_eye.png" alt="Black Eye" width="32" height="32" />
+<img src="https://github.com/Jetpack-Cat/files/blob/main/wiki/eyes/black_eye.png" alt="Black Eye" width="48" height="48" /> 
+<img src="https://github.com/Jetpack-Cat/files/blob/main/wiki/eyes/cold_eye.png" alt="Cold Eye" width="48" height="48" /> 
+<img src="https://github.com/Jetpack-Cat/files/blob/main/wiki/eyes/corrupted_eye.png" alt="Corrupted Eye" width="48" height="48" />
+<img src="https://github.com/Jetpack-Cat/files/blob/main/wiki/eyes/end_crystal_eye.png" alt="End Crystal Eye" width="48" height="48" /> 
+<img src="https://github.com/Jetpack-Cat/files/blob/main/wiki/eyes/guardian_eye.png" alt="Guardian Eye" width="48" height="48" /> 
+<img src="https://github.com/Jetpack-Cat/files/blob/main/wiki/eyes/lost_eye.png" alt="Lost Eye" width="48" height="48" />
+<img src="https://github.com/Jetpack-Cat/files/blob/main/wiki/eyes/magical_eye.png" alt="Magical Eye" width="48" height="48" /> 
+<img src="https://github.com/Jetpack-Cat/files/blob/main/wiki/eyes/nether_eye.png" alt="Nether Eye" width="48" height="48" /> 
+<img src="https://github.com/Jetpack-Cat/files/blob/main/wiki/eyes/old_eye.png" alt="Old Eye" width="48" height="48" />
+<img src="https://github.com/Jetpack-Cat/files/blob/main/wiki/eyes/rogue_eye.png" alt="Rogue Eye" width="48" height="48" /> 
+<img src="https://github.com/Jetpack-Cat/files/blob/main/wiki/eyes/witch_eye.png" alt="Witch Eye" width="48" height="48" /> 
+<img src="https://github.com/Jetpack-Cat/files/blob/main/wiki/eyes/wither_eye.png" alt="Wither Eye" width="48" height="48" />
 
 
 
