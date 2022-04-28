@@ -1,5 +1,5 @@
 ### **Scarecrows**
-Scarecrows will scare away mobs, but not all mobs. A plain scarecrow will only scare zombies. You can create outfits for the scarecrow, each outfit will scare away different mobs. Once you place a scarecrow, if you break it you'll get a worthless armor stand back. So carefully consider where you want it placed.
+Scarecrows will scare away mobs, but not all mobs. A plain scarecrow will only scare zombies. You can create outfits for the scarecrow, each outfit will scare away different mobs. Once you place a scarecrow, if you break it you'll get a worthless armor stand back. So carefully consider where you're going to place it.
 
 **Wolf Outfit** Protects against all Skeleton-like mobs.
 
