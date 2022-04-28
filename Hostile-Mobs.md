@@ -1,3 +1,12 @@
+### **Scarecrows**
+Scarecrows will scare away mobs, but not all mobs. A plain scarecrow will only scare zombies. You can create outfits for the scarecrow, each outfit will scare away different mobs.
+
+**Wolf Outfit** Protects against all Skeleton-like mobs.
+**Ocelot Outfit** - Protects agaist all Creeper-like amd spider mobs. 
+**Guardian Outfit** - Protects agaist all Enderman-like mobs.
+
+You'll need 4 scarecrows to protect against all kinds of vanilla mobs. Scarecrows do not protect against monsters.
+
 ### **More Dangerous**
 All hostile mobs are faster, stronger, and have more health. Zombies spawn in waves throughout the night, starting in lower numbers and increasing over time. Zombies and skeletons spawn with gear, which increases in durability over time. Additionally, zombies will start to spawn with weapons that do more damage. On day 3 they start to break down wooden doors and dirt to find you. All mobs have a chance to use certain items like ender pearls to get to you faster. 
 
