@@ -1,6 +1,16 @@
 | SKELETON | Link |
 | -------- | ---- |
- |- _ - strawberry zombie - _ -| 	https://www.planetminecraft.com/mob-skin/strawberry-zombie/| 
+|Ghos|	https://www.planetminecraft.com/mob-skin/ghost-4780707/|
+
+
+
+
+
+
+
+
+
+
 
 | First Header  | Second Header |
 | ------------- | ------------- |
