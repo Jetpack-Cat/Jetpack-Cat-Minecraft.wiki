@@ -8,5 +8,5 @@ Skeleton Vanguard MCD https://www.planetminecraft.com/mob-skin/skeleton-vanguard
 
 | First Header  | Second Header |
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| mario: dry bones  | https://www.planetminecraft.com/mob-skin/mario-dry-bones/  |
+| Lizather (𝗙𝘂𝗿-𝗰𝗮𝗹𝘆𝗽𝘀𝗲)  | https://www.planetminecraft.com/mob-skin/komodo-wither/  |
