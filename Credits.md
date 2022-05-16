@@ -1,6 +1,6 @@
 | SKELETON | Link |
 | -------- | ---- |
-|Cofagrigus - Pokemon Zombie Replacer|https://www.planetminecraft.com/mob-skin/cofagrigus-pokemon-zombie-replacer/|
+| Cofagrigus - Pokemon Zombie Replacer | https://www.planetminecraft.com/mob-skin/cofagrigus-pokemon-zombie-replacer/ |
 
 
 
