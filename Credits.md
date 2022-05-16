@@ -14,6 +14,8 @@
 
 | First Header  | Second Header |
 | ------------- | ------------- |
+| - _ - strawberry zombie - _ -
+| https://www.planetminecraft.com/mob-skin/strawberry-zombie/ |
 |- _ - strawberry zombie - _ -
 |https://www.planetminecraft.com/mob-skin/strawberry-zombie/|	
 |Specimen 2 - Spooky's Jump Scare Mansion
