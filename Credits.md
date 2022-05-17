@@ -1,6 +1,6 @@
 | Mob | Link |
 | -------- | ---- |
-|  ##ZOMBIE | |
+|  **ZOMBIE** | |
 | - _ - strawberry zombie - _ - | https://www.planetminecraft.com/mob-skin/strawberry-zombie/ |
 | Specimen 2 - Spooky's Jump Scare Mansion | https://www.planetminecraft.com/mob-skin/specimen-2-spooky-s-jump-scare-mansion/ |
 | grunt from Madness Combat | https://www.planetminecraft.com/mob-skin/grunt-from-madness-combat/ |
@@ -47,9 +47,12 @@
 | Bloody Odd(scary?) Zombie | https://www.planetminecraft.com/mob-skin/bloody-odd-zombie/ |
 | wolf man | https://www.planetminecraft.com/mob-skin/wolf-man-5051093/ |
 | Carrot Zombie | https://www.planetminecraft.com/mob-skin/carrot-zombie/ |
-| | |
-| | |
-| SKELETON | |
+
+
+***
+
+
+| **SKELETON** | |
 | mario: dry bones | https://www.planetminecraft.com/mob-skin/mario-dry-bones/ |
 | Lizather (𝗙𝘂𝗿-𝗰𝗮𝗹𝘆𝗽𝘀𝗲) | https://www.planetminecraft.com/mob-skin/komodo-wither/ |
 | Elecman.EXE | https://www.planetminecraft.com/mob-skin/elecman-exe-5396121/ |
