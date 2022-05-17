@@ -1,6 +1,6 @@
 | Mob | Link |
 | -------- | ---- |
-| #_ZOMBIE_ | |
+| ## **ZOMBIE** | |
 | - _ - strawberry zombie - _ - | https://www.planetminecraft.com/mob-skin/strawberry-zombie/ |
 | Specimen 2 - Spooky's Jump Scare Mansion | https://www.planetminecraft.com/mob-skin/specimen-2-spooky-s-jump-scare-mansion/ |
 | grunt from Madness Combat | https://www.planetminecraft.com/mob-skin/grunt-from-madness-combat/ |
