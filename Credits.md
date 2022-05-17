@@ -49,9 +49,6 @@
 | Carrot Zombie | https://www.planetminecraft.com/mob-skin/carrot-zombie/ |
 
 
-***
-
-
 | **SKELETON** | |
 | mario: dry bones | https://www.planetminecraft.com/mob-skin/mario-dry-bones/ |
 | Lizather (𝗙𝘂𝗿-𝗰𝗮𝗹𝘆𝗽𝘀𝗲) | https://www.planetminecraft.com/mob-skin/komodo-wither/ |
