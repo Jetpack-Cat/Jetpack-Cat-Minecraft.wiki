@@ -1,3 +1,7 @@
+Mob skin texture credits for the **Jetpack Cat Minecraft** modpack on CurseForge.
+
+This is a list of community made skin textures used in Jetpack Cat Minecraft. Below is over 1,300 rows that show the mob type, mob texture name, and the link to that texture on Planet Minecraft.
+
 | Mob | Link |
 | -------- | ---- |
 |  **ZOMBIE** | |
