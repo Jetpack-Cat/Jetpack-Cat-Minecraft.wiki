@@ -2,7 +2,7 @@
 
 Use the links on the right.
 
-**Jetpack Cat Minecraft** was created by and for the YouTube channel **[Jetpack Cat](https://youtube.com/c/jetpackcat)**.
+**Jetpack Cat Minecraft** was created by the YouTube channel **[Jetpack Cat](https://youtube.com/c/jetpackcat)**. A second YouTube channel for Minecraft only called **[Jetpack Cat Minecraft](https://www.youtube.com/channel/UCpbZjb0o2Nx9MTrIOjeuL_w)** is where we'll be playing our Modpack.  
 
 You can also join the **[Discord](https://discord.gg/whatever)** to ask any questions you may have, or just hang out. 
 
