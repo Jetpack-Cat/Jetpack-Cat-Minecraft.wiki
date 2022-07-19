@@ -5,7 +5,7 @@ As of version 2.5
 
 Understanding what partying up does, allying, and creating a team all do.
 
-**Partying up** is only to show you your party members’ vital signs in the top left of your screen. That is all it does.
+**Partying up** is only to show you your party members’ vital signs in the top left of your screen - that is all it does.
 
 **Creating a team** There is no quest sharing in this modpack, but in order to ally with another player, each player must create a team. A team does nothing in this modpack but allows you to use the Ally feature.
 
