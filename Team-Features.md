@@ -15,7 +15,8 @@ Do not ally with another player unless you want them to be able to do these thin
 
 ## **To allow other players to build on your claimed land**
 
-**Use command** /ftbteams party create &lt;What you want your claimed land to be called>
+**Use command** 
+/ftbteams party create &lt;What you want your claimed land to be called>
 
 Example: /ftbteams party create JetpackCat Land
 
@@ -38,7 +39,7 @@ when you’re on a server and there’s players you don’t want to see vital si
 
 If you use the button in the quest menu to party up, it will invite every player on the server to join your party. This is typically for a friend's server.
 
-Someone needs to run the command:
+**Someone needs to run the command**:
 
 /party invite <player name>
 
