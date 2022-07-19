@@ -9,7 +9,9 @@ Understanding what partying up does, allying, and creating a team all do.
 
 **Creating a team** There is no quest sharing in this modpack, but in order to ally with another player, each player must create a team. A team does nothing in this modpack but allows you to use the Ally feature.
 
-**Allying** with another player allows that player to do everything you can do on your claimed land. They can take items from your chests, break blocks, and open doors. Allying with another player is only for allowing them to do these things on your land, that’s all it does. Do not ally with another player unless you want them to be able to do these things on your land. If another player allies with you, you’ll be allowed to do these things on their land.
+**Allying** with another player allows that player to do everything you can do on your claimed land. They can take items from your chests, break blocks, and open doors. Allying with another player is only for allowing them to do these things on your land, that’s all it does. 
+
+Do not ally with another player unless you want them to be able to do these things on your land. If another player allies with you, you’ll be allowed to do these things on their land.
 
 ## **To allow other players to build on your claimed land**
 
