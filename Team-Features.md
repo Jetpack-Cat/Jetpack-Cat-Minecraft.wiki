@@ -1,5 +1,5 @@
 
-As of version 2.5
+As of version 2.6
 
 ## **Team features:**
 
