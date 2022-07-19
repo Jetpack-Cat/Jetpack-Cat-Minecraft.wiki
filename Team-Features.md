@@ -15,10 +15,10 @@ Do not ally with another player unless you want them to be able to do these thin
 
 ## **To allow other players to build on your claimed land**
 
-** 
-Use command** /ftbteams party create &lt;What you want your claimed land to be called>
+**Use command** /ftbteams party create &lt;What you want your claimed land to be called>
 
 Example: /ftbteams party create JetpackCat Land
+
 
 **Then use command:**
 
@@ -26,11 +26,13 @@ Example: /ftbteams party create JetpackCat Land
 
 Example: /ftbteams party allies add idiotface
 
+
 This will give that player permission to do anything you can on your claimed land.
 
 You cannot join or invite other players to your team, but you can still ally with them. This modpack works in a way where you cannot share quests, so the feature for quest sharing has been turned off. The only reason you need to create a team is because the ally feature is locked behind you being on a team, even if you’re on a team by yourself.
 
-**To only party with specific players**
+
+## **To only party with specific players**
 
 when you’re on a server and there’s players you don’t want to see vital signs for, but other players you do:
 
