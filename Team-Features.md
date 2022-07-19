@@ -1,7 +1,7 @@
 
-## As of version 2.5
+As of version 2.5
 
-**##Team features:**
+## **Team features:**
 
 Understanding what partying up does, allying, and creating a team all do.
 
