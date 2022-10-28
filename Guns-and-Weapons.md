@@ -1,4 +1,6 @@
 ### **List of Guns**
+This info is outdated, I'll update this soon.
+
 There are nine gun-type weapons:
 
 * Assault Rifle
