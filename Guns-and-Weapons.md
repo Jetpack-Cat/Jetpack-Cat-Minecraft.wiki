@@ -1,5 +1,4 @@
 ### **List of Guns**
-This info is outdated, I'll update this soon.
 
 There are 10 gun-type weapons:
 
