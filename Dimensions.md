@@ -2,6 +2,9 @@
 
 There are a total of 10 dimensions in Jetpack Cat Minecraft.
 
+### **Dimensional Cookies**
+There are 9 dimensional cookies for you to find in chests. They spawn in every dimension, but spawn more frequently in their own dimension. Eating a Null Space dimensional cookie will teleport you to Null Space. Eating an Inner Earth dimensional cookie will teleport you to Inner Earth, etc. There is no dimensional cookie for The End dimension, and you'll only find Twilight Forest cookies in the Twilight Forest dimension.
+
 ### **Dimension Stacking**
 Dimensions are stacked and can be accessed by digging down to bedrock, or building/flying up into the sky. See the Progress page of your Black Market to see the layout of dimensions. Several dimensions will lead back to the overworld if you dig down to bedrock. The dimension descriptions in the black market will tell you which dimensions lead back to the overworld. Other dimensions will lead to the dimension below that dimension if you dig down.
 
