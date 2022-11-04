@@ -29,7 +29,7 @@ Inner Earth dimension is where all dimensions collide. It's location is currentl
 ### **Eight Bit**
 Eight Bit dimension has unique hostile mobs, and several bosses to fight. For anyone old enough, it should bring back memories of Sonic games. Dig down to bedrock to get back to New Earth.
 
-### **End**
+### **The End**
 The End dimension requires 12 different ender eyes to be placed in the End portal frame. Mother (The Ender Dragon) is much harder, so come prepared to die. You cannot get to the End using Dimensional Stacking. 
 
 ### **The Twilight Forest**
