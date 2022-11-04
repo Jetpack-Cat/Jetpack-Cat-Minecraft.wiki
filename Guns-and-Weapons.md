@@ -1,7 +1,7 @@
 ### **List of Guns**
 This info is outdated, I'll update this soon.
 
-There are nine gun-type weapons:
+There are 10 gun-type weapons:
 
 * Assault Rifle
 * Shotgun
@@ -10,8 +10,15 @@ There are nine gun-type weapons:
 * Machine Pistol
 * Pistol
 * Bazooka
-* Grenade Launcher
+* Kitty Launcher
 * Minigun
+* NRG AR
+
+### **Gun Levels**
+All but the Kitty Launcher come in 3 rarity variants: Rare, Super Rare, and Exotic. Rarer guns give you better stats like recoil, bullet spread, and sometimes fire-rate.
+
+### **Gun weight and movement speed**
+Guns will slow you down or speed you up based on their rarity and weight. Heavier guns will make you run slower, but the higher the rarity the less of a speed penalty will be applied.
 
 ### **Coloring Guns**
 You can change the color of your guns by placing them on a crafting table with a dye. You may need to do it several times to change the color fully. The NRG AR will not change color.
