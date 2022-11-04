@@ -1,26 +1,43 @@
 ### **Dimensions Info**
 
-There are a total of 7 dimensions in Jetpack Cat Minecraft. You'll need to explore them to collect resources if you want to unlock color variants for the assault rifle, and to craft some specific items.
+There are a total of 10 dimensions in Jetpack Cat Minecraft.
 
-How you get to each dimension is for you to discover.
+### **Dimension Stacking**
+Dimensions are stacked and can be accessed by digging down to bedrock, or building/flying up into the sky. See the Progress page of your Black Market to see the layout of dimensions. Several dimensions will lead back to the overworld if you dig down to bedrock. The dimension descriptions in the black market will tell you which dimensions lead back to the overworld. Other dimensions will lead to the dimension below that dimension if you dig down.
 
-### **Overworld / New Earth**
-Help build villages and keep their populations alive. Marry a hot babe, get married, and have a baby to populate the village. Villages can be decimated by hostile mobs if you don't change the adults profession to be guards and archers, so that's the first thing I'd suggest you do.
+### **Scary City**
+Scary City dimension is above Gummy Land Z dimension. There's no dimension above Scary City. Digging down to bedrock will take you back to New Earth(the overworld)
 
-### **Heck**
-The Heck dimension.
-
-### **End**
-The End dimension requires 12 different ender eyes to be placed in the End portal frame. The Ender Dragon is much harder, so come prepared to die.
-
-### **Inner Earth**
-Inner Earth dimension is where all dimensions collide. It's location is currently unknown, and accessing this dimension is for you to figure out.
-
-### **Eight Bit**
-Eight Bit dimension has few unique hostile mobs, and several bosses to fight. For anyone old enough, it should bring back memories of the sega genesis. There are some resources here that will help you purchase loot boxes in the quest store.
+### **Gummy Land Z**
+Gummy Land Z is... full of gummy bears. Watch out because there's a giant brain robot that spawns every now and then that will one-shot you from a mile away. Digging down to bedrock will take you back to New Earth. Getting to y=255 will take you to Scary City.
 
 ### **Null Space**
-Null Space dimension is trip. Good luck on surviving here, because you won't. Null Space blocks can help to unlock the hard-to-get pink variant of the assault rifle, and after you've visited The End, will allow you to unlock the gun workbench.
+Null Space dimension is a trip. Good luck on surviving here, because you won't. Dig down to bedrock to reach New Earth, or get to y=255 to reach Gummy Land Z. There's also a dimensional rift that will swiftly give you levitation and launch you into Gummy Land Z.
 
-### **Gummy Land**
-Candy World dimension is... full of candy. Watch out because there's a giant brain robot that spawns every now and then that will one-shot you from a mile away. Some of the gummy mobs will help you to unlock color variants of the assault rifle in the quest shop.
+### **Overworld / New Earth**
+Help build villages and keep their populations alive. Marry a hot babe, get married, and have a baby to populate the village. Dig down to bedrock to get to Heck dimension, or get to y=255 to get to Null Space Dimension.
+
+### **Heck**
+The Heck dimension... It's scary, it's dangerous. Dig down to bedrock to reach Inner Earth, or get to the top of Heck to get back to New Earth.
+
+### **Inner Earth**
+Inner Earth dimension is where all dimensions collide. It's location is currently unknown. Dig down to bedrock to get back to New Earth, or get to y=255 to reach Eight Bit dimension.
+
+### **Eight Bit**
+Eight Bit dimension has unique hostile mobs, and several bosses to fight. For anyone old enough, it should bring back memories of Sonic games. Dig down to bedrock to get back to New Earth.
+
+### **End**
+The End dimension requires 12 different ender eyes to be placed in the End portal frame. Mother (The Ender Dragon) is much harder, so come prepared to die. You cannot get to the End using Dimensional Stacking. 
+
+### **The Twilight Forest**
+This dimension is locked behind you reaching The End dimension. Once you reach The End, get to y=255 to reach the Twilight Forest. Digging down to bedrock will take you back to New Earth.
+
+### **The Broken Forest**
+This dimension is hidden, you'll have to figure out how to get there. 
+
+
+
+
+
+
+
